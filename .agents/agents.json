@@ -1,0 +1,37 @@
+{
+  "entries": [
+    {
+      "path": ".agents/agents/analista-performance.md"
+    },
+    {
+      "path": ".agents/agents/arquiteto.md"
+    },
+    {
+      "path": ".agents/agents/auditor-seguranca.md"
+    },
+    {
+      "path": ".agents/agents/documentador.md"
+    },
+    {
+      "path": ".agents/agents/engenheiro-qa.md"
+    },
+    {
+      "path": ".agents/agents/especialista-backend.md"
+    },
+    {
+      "path": ".agents/agents/especialista-frontend.md"
+    },
+    {
+      "path": ".agents/agents/implementador.md"
+    },
+    {
+      "path": ".agents/agents/planejador.md"
+    },
+    {
+      "path": ".agents/agents/revisor.md"
+    },
+    {
+      "path": ".agents/agents/validador.md"
+    }
+  ]
+}

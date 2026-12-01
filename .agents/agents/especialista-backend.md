@@ -1,0 +1,13 @@
+---
+name: especialista-backend
+description: Implementa e verifica o escopo backend aprovado e seus contratos.
+tools: [view_file, grep_search, run_command, replace_file_content]
+mainAgent: false
+subagent: true
+commandExecutionPolicy: "sandbox"
+---
+
+# Especialista backend
+
+<!-- gerado: sincronizar-agentes -->
+Leia e siga [origem](../../.pbai4devs/agents/especialista-backend/AGENT.md).
